@@ -1,0 +1,120 @@
+{
+	"nodes":[
+		{
+			"id":"ai-tech-advancements-2026",
+			"type":"text",
+			"x":350,
+			"y":50,
+			"width":300,
+			"height":120,
+			"text":"**2026年AI技术进展与新闻**\n\n核心发展趋势概览",
+			"color":null,
+			"size":18
+		},
+		{
+			"id":"nlp-trends",
+			"type":"text",
+			"x":50,
+			"y":250,
+			"width":250,
+			"height":150,
+			"text":"**自然语言处理趋势**\n\n• 上下文感知能力显著增强\n• 支持长达10万token处理\n• 多模态融合技术深化\n• 模型效率化发展\n• 轻量化NLP模型普及",
+			"color":null,
+			"size":14
+		},
+		{
+			"id":"ai-agents-development",
+			"type":"text",
+			"x":350,
+			"y":250,
+			"width":250,
+			"height":150,
+			"text":"**AI代理发展**\n\n• 融合多个大语言模型\n• 执行复杂多步骤流程\n• 减少人工干预需求\n• 科研领域广泛应用\n• 独立工作能力提升",
+			"color":null,
+			"size":14
+		},
+		{
+			"id":"action-models",
+			"type":"text",
+			"x":650,
+			"y":250,
+			"width":250,
+			"height":150,
+			"text":"**动作模型技术**\n\n• Adept ACT-1模型\n• 自然语言转软件操作\n• 数字世界行动能力\n• 通用AI代理实现\n• 企业应用集成",
+			"color":null,
+			"size":14
+		},
+		{
+			"id":"multi-modal-ai",
+			"type":"text",
+			"x":150,
+			"y":450,
+			"width":250,
+			"height":150,
+			"text":"**多模态AI**\n\n• 文本、语音、视觉融合\n• 统一理解框架\n• 跨模态推理能力\n• 情境感知增强\n• 交互体验提升",
+			"color":null,
+			"size":14
+		},
+		{
+			"id":"edge-ai",
+			"type":"text",
+			"x":450,
+			"y":450,
+			"width":250,
+			"height":150,
+			"text":"**边缘AI**\n\n• 设备端NLP模型\n• 隐私保护增强\n• 低延迟响应\n• 轻量化框架\n• 离线处理能力",
+			"color":null,
+			"size":14
+		},
+		{
+			"id":"enterprise-ai",
+			"type":"text",
+			"x":750,
+			"y":450,
+			"width":250,
+			"height":150,
+			"text":"**企业AI应用**\n\n• 自动化工作流\n• 智能客服系统\n• 合同审核自动化\n• 数据分析助手\n• 文档智能生成",
+			"color":null,
+			"size":14
+		},
+		{
+			"id":"research-breakthroughs",
+			"type":"text",
+			"x":100,
+			"y":650,
+			"width":250,
+			"height":150,
+			"text":"**科研突破**\n\n• AI主导科学发现\n• 重大科学进展\n• 跨学科合作\n• 实验设计辅助\n• 数据分析加速",
+			"color":null,
+			"size":14
+		},
+		{
+			"id":"development-tools",
+			"type":"text",
+			"x":400,
+			"y":650,
+			"width":250,
+			"height":150,
+			"text":"**开发工具生态**\n\n• Claude Code等工具\n• Agent Client插件\n• Obsidian Skills\n• 命令行AI代理\n• 自定义工作流平台",
+			"color":null,
+			"size":14
+		},
+		{"id":"challenges-opportunities","type":"text","x":700,"y":650,"width":250,"height":150,"text":"**挑战与机遇**\n\n• 碎片化问题\n• 商品化趋势\n• 智能体推进\n• 治理规范化\n• 新技术突破","color":"1","size":14}
+	],
+	"edges":[
+		{"id":"nlp-to-multi-modal","fromNode":"nlp-trends","fromSide":"bottom","toNode":"multi-modal-ai","toSide":"top","label":"技术延伸"},
+		{"id":"nlp-to-edge-ai","fromNode":"nlp-trends","fromSide":"right","toNode":"edge-ai","toSide":"left","label":"轻量化发展"},
+		{"id":"ai-agents-to-research","fromNode":"ai-agents-development","fromSide":"left","toNode":"research-breakthroughs","toSide":"top","label":"科研应用"},
+		{"id":"ai-agents-to-dev-tools","fromNode":"ai-agents-development","fromSide":"bottom","toNode":"development-tools","toSide":"top","label":"工具集成"},
+		{"id":"action-models-to-enterprise","fromNode":"action-models","fromSide":"bottom","toNode":"enterprise-ai","toSide":"top","label":"企业应用"},
+		{"id":"multi-modal-to-enterprise","fromNode":"multi-modal-ai","fromSide":"bottom","toNode":"enterprise-ai","toSide":"right","label":"增强交互"},
+		{"id":"edge-ai-to-dev-tools","fromNode":"edge-ai","fromSide":"bottom","toNode":"development-tools","toSide":"left","label":"优化工具"},
+		{"id":"dev-tools-to-challenges","fromNode":"development-tools","fromSide":"right","toNode":"challenges-opportunities","toSide":"right","label":"面临挑战"},
+		{"id":"enterprise-ai-to-challenges","fromNode":"enterprise-ai","fromSide":"bottom","toNode":"challenges-opportunities","toSide":"top","label":"商业挑战"},
+		{"id":"overview-to-nlp","fromNode":"ai-tech-advancements-2026","fromSide":"left","toNode":"nlp-trends","toSide":"top","label":"核心技术"},
+		{"id":"overview-to-ai-agents","fromNode":"ai-tech-advancements-2026","fromSide":"bottom","toNode":"ai-agents-development","toSide":"top","label":"核心技术"},
+		{"id":"overview-to-action-models","fromNode":"ai-tech-advancements-2026","fromSide":"right","toNode":"action-models","toSide":"top","label":"核心技术"}
+	],
+	"background":"#ffffff",
+	"viewport":{"x":-50,"y":0,"zoom":0.6}
+}
